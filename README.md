@@ -16,7 +16,8 @@ A lightweight terminal-based video player in Python using OpenCV and NumPy to re
 
 Install dependencies:
 ```bash
-pip install opencv-python numpy```
+pip install opencv-python numpy
+```
 
 ## Development & Test Hardware
 Developed and benchmarked on a Lenovo ThinkPad L460 (20FV) I3-6100U 4GB DDR3L windows 10
