@@ -24,7 +24,8 @@ Developed and benchmarked on a Lenovo ThinkPad L460 (20FV) I3-6100U 4GB DDR3L wi
 
 ## Usage
 ```bash
-python ASCII-VERSION4.py "path/to/video.mp4"```
+python ASCII-VERSION4.py "path/to/video.mp4"
+```
 
 ## Controls
 - Space Pause / Play 
